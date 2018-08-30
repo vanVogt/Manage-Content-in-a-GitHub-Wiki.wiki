@@ -2,9 +2,9 @@ Welcome to the Manage-Content-in-a-GitHub-Wiki wiki!
 
 # surfreport/{beachId}
 
-Returns information about surfing conditions at a specific beach ID, including the surf height, water temperature, wind, and tide. Also provides an overall recommendation about whether to go surfing.
+Returns information about para-sailing conditions at a specific inland desert dunes ID, including wind, and sand depth. Also provides an overall recommendation about whether to go desert para-sailing.
 
-`{beachId}` refers to the ID for the beach you want to look up. All Beach ID codes are available from our site.
+`{inland-desert-dunesID}` refers to the ID for the beach you want to look up. All Beach ID codes are available from our site.
 
 ## Endpoint definition
 
